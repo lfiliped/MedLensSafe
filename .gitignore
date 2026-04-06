@@ -15,6 +15,3 @@
 local.properties
 /app/release
 /app/debug
-
-/app/build/
-/.idea/
